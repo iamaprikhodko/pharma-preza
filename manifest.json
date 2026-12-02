@@ -1,0 +1,143 @@
+{
+  "title": "Презентации",
+  "subtitle": "",
+  "generatedAt": "2026-12-02T17:16:31.141Z",
+  "docs": [
+    {
+      "slug": "doc-01",
+      "title": "Campaign key visual",
+      "company": "Abbott",
+      "pages": 2,
+      "ar": "1600/1200",
+      "thumb": "pages/doc-01/thumb.webp"
+    },
+    {
+      "slug": "doc-02",
+      "title": "Isoptin · Design Concept",
+      "company": "Abbott",
+      "pages": 1,
+      "ar": "1600/4075",
+      "thumb": "pages/doc-02/thumb.webp"
+    },
+    {
+      "slug": "doc-03",
+      "title": "Similac · Design Concept",
+      "company": "Abbott",
+      "pages": 1,
+      "ar": "1600/4075",
+      "thumb": "pages/doc-03/thumb.webp"
+    },
+    {
+      "slug": "doc-04",
+      "title": "Smecta",
+      "company": "Ipsen",
+      "pages": 1,
+      "ar": "1600/5000",
+      "thumb": "pages/doc-04/thumb.webp"
+    },
+    {
+      "slug": "doc-05",
+      "title": "Diferelin",
+      "company": "Ipsen",
+      "pages": 3,
+      "ar": "1600/1200",
+      "thumb": "pages/doc-05/thumb.webp"
+    },
+    {
+      "slug": "doc-06",
+      "title": "Diferelin 2 · Design Concept",
+      "company": "Ipsen",
+      "pages": 6,
+      "ar": "1600/1200",
+      "thumb": "pages/doc-06/thumb.webp"
+    },
+    {
+      "slug": "doc-07",
+      "title": "Somatuline Autogel",
+      "company": "Ipsen",
+      "pages": 1,
+      "ar": "1600/4707",
+      "thumb": "pages/doc-07/thumb.webp"
+    },
+    {
+      "slug": "doc-08",
+      "title": "Somatuline · Design Concept",
+      "company": "Ipsen",
+      "pages": 1,
+      "ar": "1600/4075",
+      "thumb": "pages/doc-08/thumb.webp"
+    },
+    {
+      "slug": "doc-09",
+      "title": "Femibion 1",
+      "company": "Dr. Reddy's",
+      "pages": 13,
+      "ar": "1600/1000",
+      "thumb": "pages/doc-09/thumb.webp"
+    },
+    {
+      "slug": "doc-10",
+      "title": "Femibion 2 · Гинекологам",
+      "company": "Dr. Reddy's",
+      "pages": 1,
+      "ar": "1600/5225",
+      "thumb": "pages/doc-10/thumb.webp"
+    },
+    {
+      "slug": "doc-11",
+      "title": "Inspra",
+      "company": "Pfizer",
+      "pages": 1,
+      "ar": "1600/4821",
+      "thumb": "pages/doc-11/thumb.webp"
+    },
+    {
+      "slug": "doc-12",
+      "title": "Nise Gel 1 · Design Concept",
+      "company": "Dr. Reddy's",
+      "pages": 1,
+      "ar": "1600/3163",
+      "thumb": "pages/doc-12/thumb.webp"
+    },
+    {
+      "slug": "doc-13",
+      "title": "Nise Gel 2 · Design Concept",
+      "company": "Dr. Reddy's",
+      "pages": 1,
+      "ar": "1600/3860",
+      "thumb": "pages/doc-13/thumb.webp"
+    },
+    {
+      "slug": "doc-14",
+      "title": "Plagril",
+      "company": "Dr. Reddy's",
+      "pages": 1,
+      "ar": "1600/3741",
+      "thumb": "pages/doc-14/thumb.webp"
+    },
+    {
+      "slug": "doc-15",
+      "title": "Ketorol Gel",
+      "company": "Dr. Reddy's",
+      "pages": 1,
+      "ar": "1600/4188",
+      "thumb": "pages/doc-15/thumb.webp"
+    },
+    {
+      "slug": "doc-16",
+      "title": "Nasivin · Design Concept",
+      "company": "Dr. Reddy's",
+      "pages": 1,
+      "ar": "1600/3860",
+      "thumb": "pages/doc-16/thumb.webp"
+    },
+    {
+      "slug": "doc-17",
+      "title": "Reduxin",
+      "company": "Промомед",
+      "pages": 8,
+      "ar": "1600/1200",
+      "thumb": "pages/doc-17/thumb.webp"
+    }
+  ]
+}

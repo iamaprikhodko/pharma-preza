@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Презентации</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <header class="brand">
+          <h1 id="site-title">Презентации</h1>
+          <p id="site-subtitle" hidden></p>
+        </header>
+        <nav class="doc-list" id="doc-list" aria-label="Список презентаций"></nav>
+        <footer class="sidebar-foot">Материалы не предназначены для пациентов</footer>
+      </aside>
+
+      <main class="viewer" id="viewer">
+        <div class="toolbar">
+          <div class="toolbar-title" id="current-title">Выберите презентацию</div>
+          <div class="toolbar-actions">
+            <span class="page-indicator" id="page-indicator"></span>
+            <button class="tb-btn" id="zoom-out" title="Уменьшить" aria-label="Уменьшить">−</button>
+            <button class="tb-btn" id="zoom-in" title="Увеличить" aria-label="Увеличить">+</button>
+            <button class="tb-btn" id="fullscreen" title="На весь экран" aria-label="На весь экран">⛶</button>
+          </div>
+        </div>
+        <div class="pages" id="pages" tabindex="0"></div>
+        <div class="empty-state" id="empty-state">
+          <p>Презентации скоро появятся</p>
+        </div>
+      </main>
+    </div>
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
