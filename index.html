@@ -4,6 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex, nofollow" />
+    <script>
+      // Экранам ≤900px — мобильная версия (отдельные файлы, не адаптив)
+      if (matchMedia('(max-width: 900px)').matches) location.replace('mobile/');
+    </script>
     <title>Презентации</title>
     <link rel="stylesheet" href="styles.css" />
   </head>

@@ -70,7 +70,9 @@ function openDoc(slug) {
   state.page = 1;
 
   for (const card of els.list.querySelectorAll('.doc-card')) {
-    card.classList.toggle('active', card.dataset.slug === slug);
+    const active = card.dataset.slug === slug;
+    card.classList.toggle('active', active);
+    if (active) card.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'nearest' });
   }
 
   els.currentTitle.textContent = doc.title;
