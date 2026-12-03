@@ -23,12 +23,49 @@ body {
   background: var(--bg);
   color: var(--ink);
   overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------- полоса дизайнера ---------- */
+
+.designer-banner {
+  flex-shrink: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 14px;
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 6px 12px;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.db-name {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.db-tg {
+  font-size: 11px;
+  align-self: center;
+  color: #fff;
+  opacity: 0.72;
+  text-decoration: none;
+}
+
+.db-tg:hover {
+  opacity: 1;
+  text-decoration: underline;
 }
 
 .layout {
   display: grid;
   grid-template-columns: 244px 1fr;
-  height: 100vh;
+  flex: 1;
+  min-height: 0;
 }
 
 /* ---------- левая колонка ---------- */
