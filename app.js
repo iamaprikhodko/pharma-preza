@@ -35,7 +35,17 @@ function plural(n, forms) {
 
 function renderList() {
   els.list.innerHTML = '';
+  let lastCompany = null;
   for (const doc of state.manifest.docs) {
+    const company = doc.company || 'Другие';
+    if (company !== lastCompany) {
+      const group = document.createElement('div');
+      group.className = 'doc-group';
+      group.textContent = company;
+      els.list.append(group);
+      lastCompany = company;
+    }
+
     const card = document.createElement('button');
     card.className = 'doc-card';
     card.dataset.slug = doc.slug;
