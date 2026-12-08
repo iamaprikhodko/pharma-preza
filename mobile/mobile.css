@@ -86,7 +86,7 @@ body {
 .company-chips {
   display: flex;
   gap: 6px;
-  padding: 8px 12px 0;
+  padding: 8px 12px 10px;
   overflow-x: auto;
   scrollbar-width: none;
   background: var(--panel);

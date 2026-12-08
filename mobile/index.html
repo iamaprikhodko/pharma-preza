@@ -6,9 +6,13 @@
     <meta name="robots" content="noindex, nofollow" />
     <script>
       // Мобильная версия живёт на ≤900px: при растягивании окна за границу — обратно на десктоп.
-      var mqMobile = matchMedia('(max-width: 900px)');
-      if (!mqMobile.matches) location.replace('../');
-      mqMobile.addEventListener('change', function (e) { if (!e.matches) location.replace('../'); });
+      // В режиме превью (preview.html) редирект отключаем, чтобы фрейм всегда показывал мобилку.
+      var isPreview = location.search.indexOf('preview=1') !== -1;
+      if (!isPreview) {
+        var mqMobile = matchMedia('(max-width: 900px)');
+        if (!mqMobile.matches) location.replace('../');
+        mqMobile.addEventListener('change', function (e) { if (!e.matches) location.replace('../'); });
+      }
     </script>
     <title>Презентации</title>
     <link rel="stylesheet" href="mobile.css" />
